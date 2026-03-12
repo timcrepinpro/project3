@@ -5,7 +5,7 @@ class Order
     public bool ispaid;
     private Customer customer;
     private List<Product> products;
-    private int id;
+    private int id{get;}
     private static int nextId = 1;
     // definie les valeur de literation de la classe order
     public Order(int ordernumber, int totalamount, bool ispaid, Customer customer)

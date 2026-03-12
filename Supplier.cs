@@ -3,7 +3,7 @@ class Supplier
     private string name;
     private string city;
     private string phone;
-    private int id;
+    private int id{get;}
     private static int nextId = 1;
 
     public Supplier(string name, string city, string phone)

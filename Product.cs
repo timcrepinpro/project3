@@ -3,7 +3,7 @@ class Product
     private string name;
     private int price;
     private Supplier supplier;
-    private int id;
+    private int id{get;}
     private static int nextId = 1;
 
 
