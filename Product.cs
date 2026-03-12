@@ -2,15 +2,19 @@ class Product
 {
     private string name;
     private int price;
+    private Supplier supplier;
+    private int id;
+    private static int nextId = 1;
 
 
 
-    public Product( string name, int price)
+    public Product( string name, int price ,Supplier supplier)
     {
         this.name = name;
         this.price = price;
-
-        
+        this.supplier = supplier;
+        this.id = nextId++;
+        nextId++; 
     }
 
     public void Getinfo()

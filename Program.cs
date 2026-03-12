@@ -6,11 +6,11 @@ class Program
     {
         Console.WriteLine("Hello, World!");
 
-        Product product1 = new Product("Laptop", 1200);
-        product1.Getinfo();
+        
+        
         Customer customer1 = new Customer("alice", "Martin", "alice@email.com");
         customer1.Getinfo();
-        Order order1 = new Order(1001, 350, true);
+        Order order1 = new Order(1001, 350, true, customer1);
         order1.Getinfo();
         Item item1 = new Item("smartphone", 800, 25);
         item1.Getinfo();
@@ -22,10 +22,16 @@ class Program
         category2.Getinfo();
         Category category3 = new Category("clothing", "clothes and accessories");
         category3.Getinfo();
+        Product product1 = new Product("Laptop", 1200, supplier1);
+        product1.Getinfo();
        
 
 
     }
 }
-        
+
+
+
+
+
 
