@@ -1,7 +1,7 @@
 class Product
 {
     private string name;
-    private int price;
+    public int Price{get;}
     private Supplier supplier;
     private int id{get;}
     private static int nextId = 1;
@@ -11,7 +11,7 @@ class Product
     public Product( string name, int price ,Supplier supplier)
     {
         this.name = name;
-        this.price = price;
+        this.Price = price;
         this.supplier = supplier;
         this.id = nextId++;
         nextId++; 
@@ -19,7 +19,7 @@ class Product
 
     public void Getinfo()
     {
-        Console.WriteLine($"name: {this.name} \nprice: {this.price}");
+        Console.WriteLine($"name: {this.name} \nprice: {this.Price}");
     }   
 
 

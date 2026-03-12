@@ -23,5 +23,25 @@ class Order
     {
         Console.WriteLine($"ordernumber: {this.ordernumber} \ntotalamount: {this.totalamount} \nispaid: {this.ispaid} ");
     }
-
+    public void AddProduct(Product product)
+    {
+        this.products.Add(product);
+    }
+    public void displayProducts()
+    {
+        Console.WriteLine("Products in the order:");
+        foreach (var product in products)
+        {
+            product.Getinfo();
+            Console.WriteLine();
+        }
+    }
+    public void calculateTotal()
+    {
+        this.totalamount = 0;
+        foreach (var product in products)
+        {
+            this.totalamount += product.Price;
+        }
+    }
 }

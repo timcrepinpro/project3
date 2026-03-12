@@ -12,8 +12,8 @@ class Program
         customer1.Getinfo();
         Order order1 = new Order(1001, 350, true, customer1);
         order1.Getinfo();
-        Item item1 = new Item("smartphone", 800, 25);
-        item1.Getinfo();
+        
+        
         Supplier supplier1 = new Supplier("TechSupplies", "paris", "0102030405");
         supplier1.Getinfo();
         Category category1 = new Category("electronics", "devices devices");
@@ -24,6 +24,14 @@ class Program
         category3.Getinfo();
         Product product1 = new Product("Laptop", 1200, supplier1);
         product1.Getinfo();
+        Item item1 = new Item("smartphone", 800, 25, supplier1);
+        item1.Getinfo();
+        Customer customer2 = new Customer("bob", "Durant", "bob@email.com");
+        customer2.Getinfo();
+        Item item2 = new Item("keyboard", 80, 50, supplier1);
+        item2.Getinfo();
+        Order order2 = new Order(1002, 80, false, customer2);
+        order2.Getinfo();
        
 
 
